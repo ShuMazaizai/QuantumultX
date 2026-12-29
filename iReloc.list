@@ -1,0 +1,3 @@
+# iReloc Anti-Snapback
+HOST,gs-loc.apple.com,REJECT
+HOST,gs-loc-cn.apple.com,REJECT
