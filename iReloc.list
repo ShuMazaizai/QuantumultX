@@ -1,3 +1,4 @@
 # iReloc Anti-Snapback
-HOST,gs-loc.apple.com,REJECT
-HOST,gs-loc-cn.apple.com,REJECT
+HOST-SUFFIX,gs-loc.apple.com,REJECT
+HOST-SUFFIX,gs-loc-cn.apple.com,REJECT
+HOST-KEYWORD,gs-loc,REJECT
